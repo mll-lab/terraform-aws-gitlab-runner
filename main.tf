@@ -120,6 +120,7 @@ locals {
 
       runners_instance_ready_command = var.runner_worker_docker_autoscaler.instance_ready_command
       delete_instances_on_shutdown   = var.runner_worker_docker_autoscaler.delete_instances_on_shutdown || var.runner_worker_docker_autoscaler_asg.enable_manager_handover
+      reservation_throttling         = var.runner_worker_docker_autoscaler.reservation_throttling
 
       use_private_key = var.runner_worker.use_private_key && var.runner_worker.type == "docker-autoscaler"
 
